@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart | Semador</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>SEMADOR</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="index.html#about">About Us</a>
+        </nav>
+
+        <button id="cart-button">Cart (0)</button>
+    </header>
+
+    <main>
+        <section class="shop-intro">
+            <h1>Your Shopping Cart</h1>
+            <p>Review the products you have selected.</p>
+        </section>
+
+        <section class="products">
+            <div id="cart-items"></div>
+
+            <h2 id="cart-total">Total: GH₵ 0.00</h2>
+
+            <a href="shop.html">Continue Shopping</a>
+            <button id="checkout-button" onclick="checkout()">
+    Proceed to Checkout
+</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Semador. All rights reserved.</p>
+    </footer>
+
+    <script src="products.js"></script>
+    <script src="cart.js"></script>
+</body>
+</html>

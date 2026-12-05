@@ -1,0 +1,193 @@
+/* General page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffaf0;
+    color: #3e2723;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #4e342e;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+}
+
+nav a:hover {
+    color: #e0b973;
+}
+
+header button {
+    background-color: #d7a86e;
+    color: #3e2723;
+    border: none;
+    padding: 10px 18px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Main section */
+main {
+    padding: 40px 7%;
+}
+
+.hero {
+    background-color: #ead7c0;
+    text-align: center;
+    padding: 90px 20px;
+    border-radius: 10px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.hero p {
+    margin-bottom: 15px;
+}
+
+.hero a {
+    display: inline-block;
+    background-color: #4e342e;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+.hero a:hover {
+    background-color: #795548;
+}
+
+/* About section */
+#about {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+#about h2 {
+    margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+    background-color: #4e342e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+/* Shop page styling */
+.shop-intro {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.shop-intro h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.products h2 {
+    margin: 30px 0 20px;
+    color: #4e342e;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.product-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.product-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    margin-bottom: 10px;
+}
+
+.product-card p {
+    margin-bottom: 10px;
+}
+
+.price {
+    color: #795548;
+    font-weight: bold;
+}
+
+.product-card button {
+    background-color: #4e342e;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.product-card button:hover {
+    background-color: #795548;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.whatsapp-button {
+    display: inline-block;
+    background-color: #6b3e26;
+    color: #ffffff;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.whatsapp-button:hover {
+    background-color: #4a2818;
+}
