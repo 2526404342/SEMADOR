@@ -1,17 +1,23 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shop | Semador</title>
+
+    <title>Shop | Semador Pastries & Drinks</title>
+
     <link rel="stylesheet" href="styles.css">
-   
 </head>
 
 <body>
 
+    <!-- HEADER -->
     <header>
-        <h2>SEMADOR</h2>
+        <a href="index.html" class="logo">
+            <img src="images/semador-logo.png"
+                 alt="Semador Pastries and Drinks">
+        </a>
 
         <nav>
             <a href="index.html">Home</a>
@@ -19,148 +25,193 @@
             <a href="index.html#about">About Us</a>
         </nav>
 
-       <button id="cart-button" onclick="window.location.href='cart.html'">
-    Cart (0)
-</button>
+        <a href="cart.html" class="cart-button" id="cart-button">
+            Cart
+        </a>
     </header>
 
     <main>
-    <section class="shop-intro">
-        <h1>Our Products</h1>
-        <p>Discover delicious pastries and refreshing Ghanaian drinks at Semador.</p>
-    </section>
 
-    <section class="products">
-        <h2>Pastries & Snacks</h2>
+        <!-- SHOP INTRODUCTION -->
+        <section class="shop-intro">
+            <p>MADE WITH LOVE, SERVED WITH JOY</p>
+            <h1>Explore Our Products</h1>
 
-        <div class="product-grid">
-            <!-- Our pastry products will go here -->
-        </div>
+            <p>
+                Discover delicious local pastries and refreshing
+                traditional Ghanaian drinks at Semador.
+            </p>
+        </section>
 
-        <h2>Traditional Ghanaian Drinks</h2>
+        <!-- PASTRIES SECTION -->
+        <section class="products">
 
-       <div class="product-grid">
+            <h2>Our Freshly Made Pastries</h2>
 
-    <div class="product-card">
-        <img class="product-image"
-             src="images/bofrot.png"
-             alt="Fresh Ghanaian Bofrot">
+            <div class="product-grid">
 
-        <h3>Bofrot</h3>
-        <p>Freshly prepared Ghanaian sweet dough balls.</p>
-        <p class="price">GH₵ 5.00</p>
-       <button onclick="addToCart(1)">Add to Cart</button>
-    </div>
+                <div class="product-card">
+                    <img class="product-image"
+                         src="images/bofrot.png"
+                         alt="Ghanaian Bofrot">
 
+                    <h3>Bofrot</h3>
+                    <p>Freshly prepared Ghanaian sweet dough balls.</p>
+                    <p class="price">GH₵ 5.00</p>
 
+                    <button onclick="addToCart(1)">
+                        Add to Cart
+                    </button>
+                </div>
 
-<div class="product-card">
-    <img class="product-image"
-     src="images/meat-pie.png"
-     alt="Freshly baked meat pie">
+                <div class="product-card">
+                    <img class="product-image"
+                         src="images/meat-pie.png"
+                         alt="Meat Pie">
 
-    <h3>Meat Pie</h3>
-    <p>A tasty pastry filled with seasoned meat.</p>
-    <p class="price">GH₵ 15.00</p>
-    <button onclick="addToCart(2)">Add to Cart</button>
-</div>
+                    <h3>Meat Pie</h3>
+                    <p>A tasty pastry filled with seasoned meat.</p>
+                    <p class="price">GH₵ 15.00</p>
 
-<div class="product-card">
-   <img class="product-image"
-     src="images/polo.jpg"
-     alt="Coconut Polo pastry">
+                    <button onclick="addToCart(2)">
+                        Add to Cart
+                    </button>
+                </div>
 
-    <h3>Polo Pastry</h3>
-    <p>A delicious treat from Semador.</p>
-    <p class="price">GH₵ 8.00</p>
-    <button onclick="addToCart(3)">Add to Cart</button>
-</div>
+                <div class="product-card">
+                    <img class="product-image"
+                         src="images/polo.jpg"
+                         alt="Polo Pastry">
 
-<div class="product-card">
-   <img class="product-image"
-     src="images/cookies.png"
-     alt="Freshly baked cookies">
-     
-    <h3>Cookies</h3>
-    <p>Crunchy and delicious homemade cookies.</p>
-    <p class="price">GH₵ 10.00</p>
-   <button onclick="addToCart(4)">Add to Cart</button>
-</div>
+                    <h3>Polo Pastry</h3>
+                    <p>A delicious treat from Semador.</p>
+                    <p class="price">GH₵ 8.00</p>
 
-<div class="product-card">
-   <img class="product-image"
-     src="images/doughnut.png"
-     alt="Freshly made doughnuts">
+                    <button onclick="addToCart(3)">
+                        Add to Cart
+                    </button>
+                </div>
 
-    <h3>Doughnut</h3>
-    <p>Soft and delicious freshly made doughnuts.</p>
-    <p class="price">GH₵ 7.00</p>
-    <button onclick="addToCart(5)">Add to Cart</button>
-</div>
+                <div class="product-card">
+                    <img class="product-image"
+                         src="images/cookies.png"
+                         alt="Freshly baked Cookies">
 
-<div class="product-card">
-    <img class="product-image"
-     src="images/rock-buns.png"
-     alt="Freshly baked rock buns">
+                    <h3>Cookies</h3>
+                    <p>Crunchy and delicious homemade cookies.</p>
+                    <p class="price">GH₵ 10.00</p>
 
-    <h3>Rock Buns</h3>
-    <p>Sweet, crumbly and freshly baked rock buns.</p>
-    <p class="price">GH₵ 8.00</p>
-    
-    <button onclick="addToCart(6)">Add to Cart</button>
-</div>
+                    <button onclick="addToCart(4)">
+                        Add to Cart
+                    </button>
+                </div>
 
-<div class="product-card">
-   <img class="product-image"
-     src="images/sobolo.png"
-     alt="Refreshing Ghanaian sobolo">
+                <div class="product-card">
+                    <img class="product-image"
+                         src="images/doughnut.png"
+                         alt="Fresh Doughnut">
 
-    <h3>Sobolo</h3>
-    <p>A refreshing hibiscus drink with a delicious flavour.</p>
-    <p class="price">GH₵ 10.00</p>
-    <button onclick="addToCart(7)">Add to Cart</button>
-</div>
+                    <h3>Doughnut</h3>
+                    <p>Soft and delicious freshly made doughnuts.</p>
+                    <p class="price">GH₵ 7.00</p>
 
-<div class="product-card">
-   <img class="product-image"
-     src="images/asaana.jpg"
-     alt="Traditional Ghanaian Asaana">
+                    <button onclick="addToCart(5)">
+                        Add to Cart
+                    </button>
+                </div>
 
-    <h3>Asaana</h3>
-    <p>A traditional Ghanaian caramelised corn drink.</p>
-    <p class="price">GH₵ 10.00</p>
-    <button onclick="addToCart(8)">Add to Cart</button>
-</div>
+                <div class="product-card">
+                    <img class="product-image"
+                         src="images/rock-buns.png"
+                         alt="Fresh Rock Buns">
 
-<div class="product-card">
-    <img class="product-image"
-     src="images/lamugin.jpg"
-     alt="Traditional Ghanaian Lamugin">
+                    <h3>Rock Buns</h3>
+                    <p>Sweet, crumbly and freshly baked rock buns.</p>
+                    <p class="price">GH₵ 8.00</p>
 
-    <h3>Lamugin</h3>
-    <p>A refreshing traditional ginger drink.</p>
-    <p class="price">GH₵ 10.00</p>
-    <button onclick="addToCart(9)">Add to Cart</button>
-</div>
+                    <button onclick="addToCart(6)">
+                        Add to Cart
+                    </button>
+                </div>
 
-<div class="product-card">
-    <img class="product-image"
-         src="images/brukina.jpg"
-         alt="Traditional Ghanaian Brukina">
-    <h3>Brukina</h3>
-    <p>A creamy Ghanaian drink made with millet and milk.</p>
-    <p class="price">GH₵ 12.00</p>
-   <button onclick="addToCart(10)">Add to Cart</button>
-</div>
-        </div>
-    </section>
-</main>
+            </div>
 
+            <!-- DRINKS SECTION -->
+            <h2>Refreshing Ghanaian Drinks</h2>
+
+            <div class="product-grid">
+
+                <div class="product-card">
+                    <img class="product-image"
+                         src="images/sobolo.png"
+                         alt="Refreshing Sobolo">
+
+                    <h3>Sobolo</h3>
+                    <p>A refreshing hibiscus drink with a delicious flavour.</p>
+                    <p class="price">GH₵ 10.00</p>
+
+                    <button onclick="addToCart(7)">
+                        Add to Cart
+                    </button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-image"
+                         src="images/asaana.jpg"
+                         alt="Traditional Asaana">
+
+                    <h3>Asaana</h3>
+                    <p>A traditional Ghanaian caramelised corn drink.</p>
+                    <p class="price">GH₵ 10.00</p>
+
+                    <button onclick="addToCart(8)">
+                        Add to Cart
+                    </button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-image"
+                         src="images/lamugin.jpg"
+                         alt="Traditional Lamugin">
+
+                    <h3>Lamugin</h3>
+                    <p>A refreshing traditional ginger drink.</p>
+                    <p class="price">GH₵ 10.00</p>
+
+                    <button onclick="addToCart(9)">
+                        Add to Cart
+                    </button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-image"
+                         src="images/brukina.jpg"
+                         alt="Traditional Brukina">
+
+                    <h3>Brukina</h3>
+                    <p>A creamy Ghanaian drink made with millet and milk.</p>
+                    <p class="price">GH₵ 12.00</p>
+
+                    <button onclick="addToCart(10)">
+                        Add to Cart
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
     <footer>
-        <p>&copy; 2026 Semador. All rights reserved.</p>
+        <p>&copy; 2026 Semador Pastries & Drinks. All rights reserved.</p>
+        <p>Enjoy the goodness of local taste.</p>
     </footer>
-<script src="products.js"></script>
-<script src="cart.js"></script>
-</body>
 
+    <!-- JAVASCRIPT FILES -->
+    <script src="products.js"></script>
+    <script src="cart.js"></script>
+
+</body>
 </html>

@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,48 +7,190 @@
     <title>Semador | Local Pastries & Drinks</title>
     <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
+
+    <!-- HEADER -->
     <header>
-    <h2>SEMADOR</h2>
+        <a href="index.html" class="logo">
+            <img src="images/semador-logo.png" alt="Semador Pastries and Drinks">
+        </a>
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="shop.html">Shop</a>
-        <a href="#about">About Us</a>
-    </nav>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="about.html">About Us</a>
+        </nav>
 
-    <button>Cart (0)</button>
-</header>
+        <a href="cart.html" class="cart-button">Cart</a>
+    </header>
 
-<main>
-    <section class="hero">
-        <p>WELCOME TO SEMADOR</p>
+    <main>
 
-        <h1>A Taste of Ghana in Every Bite.</h1>
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <p class="hero-tag">WELCOME TO SEMADOR</p>
 
-        <p>
-            Enjoy delicious local pastries and refreshing
-            traditional Ghanaian drinks, freshly prepared for you.
-        </p>
+            <h1>Good Food. Great Taste. Ghanaian Goodness.</h1>
 
-        <a href="shop.html">Explore Our Products</a>
-    </section>
+            <p class="hero-description">
+                Discover delicious local pastries and refreshing
+                traditional Ghanaian drinks, all in one place.
+                Your favourite local treats are just a click away!
+            </p>
 
-    <section id="about">
-        <h2>About Semador</h2>
-        <p>
-            Semador brings you the delicious taste of Ghana
-            through our local pastries and traditional drinks.
-        </p>
-    </section>
+            <div class="hero-buttons">
+                <a href="shop.html" class="hero-btn">
+                    Shop Now
+                </a>
 
-    <a href="https://wa.me/233533534287" target="_blank" class="whatsapp-button">
-    Contact Us on WhatsApp
-</a>
-</main>
+                <a href="about.html" class="hero-secondary-btn">
+                    Get to Know Us
+                </a>
+            </div>
+        </section>
 
-<footer>
-    <p>&copy; 2026 Semador. All rights reserved.</p>
-</footer>
+
+        <!-- WELCOME MESSAGE -->
+        <section class="welcome-section">
+            <p class="section-tag">A LITTLE TASTE OF GHANA</p>
+
+            <h2>Something Delicious for Every Moment</h2>
+
+            <p>
+                Whether you're craving a tasty pastry or looking
+                for a refreshing local drink, Semador brings you
+                enjoyable flavours to make your day special.
+            </p>
+        </section>
+
+
+        <!-- FEATURED PRODUCTS -->
+        <section class="home-featured">
+            <div class="section-heading">
+                <p class="section-tag">OUR FAVOURITES</p>
+                <h2>Explore Our Local Treats</h2>
+                <p>Take a look at some of the delicious treats waiting for you.</p>
+            </div>
+
+            <div class="featured-grid">
+
+                <div class="featured-card">
+                    <img src="images/bofrot.png" alt="Fresh Ghanaian bofrot">
+
+                    <div class="featured-content">
+                        <h3>Local Pastries</h3>
+                        <p>
+                            Enjoy tasty local favourites made for
+                            every snack moment.
+                        </p>
+                        <a href="shop.html">Explore Pastries</a>
+                    </div>
+                </div>
+
+                <div class="featured-card">
+                    <img src="images/meat-pie.png" alt="Delicious meat pie">
+
+                    <div class="featured-content">
+                        <h3>Sweet & Savoury Treats</h3>
+                        <p>
+                            Find something delicious whenever
+                            you're craving a little treat.
+                        </p>
+                        <a href="shop.html">View Products</a>
+                    </div>
+                </div>
+
+                <div class="featured-card">
+                    <img src="images/sobolo.png" alt="Refreshing Ghanaian sobolo">
+
+                    <div class="featured-content">
+                        <h3>Traditional Drinks</h3>
+                        <p>
+                            Refresh yourself with familiar
+                            Ghanaian drinks and flavours.
+                        </p>
+                        <a href="shop.html">Explore Drinks</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="featured-button">
+                <a href="shop.html">View All Products</a>
+            </div>
+        </section>
+
+
+        <!-- WHY CHOOSE SEMADOR -->
+        <section class="why-semador">
+            <p class="section-tag">THE SEMADOR EXPERIENCE</p>
+
+            <h2>Why Shop With Us?</h2>
+
+            <div class="benefits-grid">
+
+                <div class="benefit-card">
+                    <h3>Local Flavours</h3>
+                    <p>
+                        Enjoy a selection of familiar Ghanaian
+                        pastries and traditional drinks.
+                    </p>
+                </div>
+
+                <div class="benefit-card">
+                    <h3>Easy Shopping</h3>
+                    <p>
+                        Browse our products, check prices and
+                        add your favourites to your cart.
+                    </p>
+                </div>
+
+                <div class="benefit-card">
+                    <h3>Easy Ordering</h3>
+                    <p>
+                        Place your order conveniently through
+                        WhatsApp.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- CALL TO ACTION -->
+        <section class="home-contact">
+            <h2>Ready to Enjoy Something Delicious?</h2>
+
+            <p>
+                Your favourite local pastries and drinks are
+                waiting for you. Explore our collection today!
+            </p>
+
+            <a href="shop.html">Start Shopping</a>
+        </section>
+
+
+        <!-- WHATSAPP CONTACT -->
+        <div class="home-whatsapp">
+            <p>Have a question or want to make an enquiry?</p>
+
+            <a href="https://wa.me/233533534287"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="whatsapp-button">
+                Contact Us on WhatsApp
+            </a>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Semador Pastries & Drinks</p>
+        <p>Taste the Goodness!</p>
+        <p>&copy; 2026 Semador. All rights reserved.</p>
+    </footer>
+
 </body>
 </html>
